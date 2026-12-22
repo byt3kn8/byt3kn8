@@ -4,21 +4,21 @@
 <text x="24" y="70" font-size="15" font-weight="600" text-anchor="start" fill="#12332b">JavaScript</text>
 <text x="306" y="70" font-size="14" font-weight="400" text-anchor="end" fill="#48665d">11 repos</text>
 <rect x="24" y="76" width="282" height="6" rx="3" fill="#cfdfd8"/>
-<rect x="24" y="76" width="163.3" height="6" rx="3" fill="#0b7a5b"/>
+<rect x="24" y="76" width="172.3" height="6" rx="3" fill="#0b7a5b"/>
 <text x="24" y="107" font-size="15" font-weight="600" text-anchor="start" fill="#12332b">Python</text>
 <text x="306" y="107" font-size="14" font-weight="400" text-anchor="end" fill="#48665d">4 repos</text>
 <rect x="24" y="113" width="282" height="6" rx="3" fill="#cfdfd8"/>
-<rect x="24" y="113" width="59.4" height="6" rx="3" fill="#0b7a5b"/>
-<text x="24" y="144" font-size="15" font-weight="600" text-anchor="start" fill="#12332b">Docker</text>
-<text x="306" y="144" font-size="14" font-weight="400" text-anchor="end" fill="#48665d">1 repo</text>
+<rect x="24" y="113" width="62.7" height="6" rx="3" fill="#0b7a5b"/>
+<text x="24" y="144" font-size="15" font-weight="600" text-anchor="start" fill="#12332b">Shell</text>
+<text x="306" y="144" font-size="14" font-weight="400" text-anchor="end" fill="#48665d">2 repos</text>
 <rect x="24" y="150" width="282" height="6" rx="3" fill="#cfdfd8"/>
-<rect x="24" y="150" width="14.8" height="6" rx="3" fill="#0b7a5b"/>
-<text x="24" y="181" font-size="15" font-weight="600" text-anchor="start" fill="#12332b">Terraform</text>
+<rect x="24" y="150" width="31.3" height="6" rx="3" fill="#0b7a5b"/>
+<text x="24" y="181" font-size="15" font-weight="600" text-anchor="start" fill="#12332b">Docker</text>
 <text x="306" y="181" font-size="14" font-weight="400" text-anchor="end" fill="#48665d">1 repo</text>
 <rect x="24" y="187" width="282" height="6" rx="3" fill="#cfdfd8"/>
-<rect x="24" y="187" width="14.8" height="6" rx="3" fill="#0b7a5b"/>
-<text x="24" y="218" font-size="15" font-weight="600" text-anchor="start" fill="#12332b">Shell</text>
+<rect x="24" y="187" width="15.7" height="6" rx="3" fill="#0b7a5b"/>
+<text x="24" y="218" font-size="15" font-weight="600" text-anchor="start" fill="#12332b">Terraform</text>
 <text x="306" y="218" font-size="14" font-weight="400" text-anchor="end" fill="#48665d">1 repo</text>
 <rect x="24" y="224" width="282" height="6" rx="3" fill="#cfdfd8"/>
-<rect x="24" y="224" width="14.8" height="6" rx="3" fill="#0b7a5b"/>
+<rect x="24" y="224" width="15.7" height="6" rx="3" fill="#0b7a5b"/>
 </svg>
