@@ -83,12 +83,12 @@ Local Books is live at [steadylocalbooks.github.io](https://steadylocalbooks.git
 ## Latest updates
 
 <!-- updates starts -->
+- **soc-detection-lab:** [Add SOC lab README](https://github.com/byt3kn8/soc-detection-lab/commit/d84d35efa810365cac880e5cda184343e2645984) (22 Dec 2026)
 - **site-guard:** [Add Site Guard README](https://github.com/byt3kn8/site-guard/commit/2c1851fcf3763de0b6bde699bcb2f6b03ad9337d) (22 Dec 2026)
 - **Twoinone:** [feat(app): add Home batch card and My Flock screen (#43)](https://github.com/byt3kn8/twoinone/commit/946827020d564425fb1d5d32e1e357c0291b2d16) (21 Dec 2026)
 - **Twoinone:** [feat(app): add evening round screen (#42)](https://github.com/byt3kn8/twoinone/commit/094b7e1b9642c5afc43b6b699eed18b243934d57) (21 Dec 2026)
 - **Twoinone:** [feat(app): add the morning round, steps 1 to 5 (#44)](https://github.com/byt3kn8/twoinone/commit/ee8dc2658a24292ff3d114f03a58dea3f999747e) (20 Dec 2026)
 - **Local Books:** [Make the site mobile responsive; update site address](https://github.com/steadylocalbooks/steadylocalbooks.github.io/commit/9173867c2d6be4ae9f852d86ac55d9773d179ebd) (19 Dec 2026)
-- **Local Books:** [Local Books website: staff picks, reservations, help me choose, membership](https://github.com/steadylocalbooks/steadylocalbooks.github.io/commit/70b99a2a448864c4c33c389013c77675d89396cc) (19 Dec 2026)
 <!-- updates ends -->
 
 ## Certifications
