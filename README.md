@@ -8,7 +8,7 @@
   <a href="https://giphy.com/gifs/animation-loop-life-26SdS6M9jzxdqq72JU"><img src="https://media.giphy.com/media/26SdS6M9jzxdqq72JU/giphy.gif" width="49%" alt="Animation of a man reading on a tablet as the scene changes around him, by sambmotion on GIPHY"></a>
 </p>
 
-I build software and automate how it gets tested, scanned and deployed. I have a Master of IT (Cybersecurity) from Charles Darwin University and nearly two years of IT experience, most recently as Site IT Support Intern at Eaton. I'm looking for junior DevOps and security analyst roles in Sydney.
+I build software and automate how it gets tested, scanned and deployed. I have a Master of IT (Cybersecurity) from Charles Darwin University and nearly two years of IT experience, most recently as Site IT Support Intern at Eaton. I'm looking for junior DevOps and security analyst roles.
 
 [LinkedIn](https://www.linkedin.com/in/oremgitonga/) · [All my repositories](https://github.com/byt3kn8?tab=repositories)
 
