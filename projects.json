@@ -1,0 +1,33 @@
+{
+  "owner": "byt3kn8",
+  "extra_owners": ["steadylocalbooks"],
+  "hide_from_updates": ["byt3kn8/byt3kn8", "byt3kn8/mgorem", "byt3kn8/CyberShujaa"],
+  "hide_languages": ["Dart", "HTML", "CSS", "SCSS", "Kotlin", "Java", "Swift", "Objective-C", "C", "C++", "CMake", "Ruby"],
+  "featured": [
+    {
+      "repo": "byt3kn8/twoinone",
+      "name": "Twoinone",
+      "about": "Offline-first farm app for Kenyan poultry farmers. Encrypted on-phone database, Azure infrastructure as code, and every change tested and scanned.",
+      "tools": ["Terraform", "GitHub Actions", "Azure"]
+    },
+    {
+      "repo": "byt3kn8/Stratigus-Private-AI",
+      "name": "Private AI",
+      "about": "Team internship prototype. Analyses web pages with a local LLM so data stays on the machine, flags sensitive input and limits prompt injection.",
+      "tools": ["Python", "Docker", "React"]
+    },
+    {
+      "repo": "steadylocalbooks/steadylocalbooks.github.io",
+      "name": "Local Books",
+      "about": "Bookshop website with staff picks, 48-hour reservations and a book recommender. No server or database to run or secure.",
+      "tools": ["JavaScript", "GitHub Pages"]
+    },
+    {
+      "repo": "byt3kn8/byt3kn8",
+      "name": "This profile",
+      "about": "A README that rebuilds itself. A scheduled workflow reads the GitHub API, redraws these cards and commits only when something changed.",
+      "tools": ["Python", "GitHub Actions"],
+      "footer": "Updates hourly"
+    }
+  ]
+}

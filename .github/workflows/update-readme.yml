@@ -1,0 +1,36 @@
+name: Update README
+
+on:
+  schedule:
+    - cron: "17 * * * *"      # every hour, at 17 minutes past
+  workflow_dispatch:          # adds a "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths: [README.md, projects.json, "scripts/**", ".github/workflows/update-readme.yml"]
+
+permissions:
+  contents: write             # lets the job commit to this repo only
+
+concurrency:
+  group: update-readme
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Rebuild the project sections
+        run: python3 scripts/update_readme.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if something changed
+        run: |
+          git add README.md assets/cards
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update project activity"
+          git push
