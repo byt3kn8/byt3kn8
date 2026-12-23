@@ -64,7 +64,7 @@ I build software and automate how it gets tested, scanned and deployed. I have a
 
 <!-- stats starts -->
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/languages-dark.svg"><img src="assets/cards/languages-light.svg" width="330" alt="Top languages by number of repos: JavaScript 11, Python 4, Shell 2, Docker 1, Terraform 1"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stats-dark.svg"><img src="assets/cards/stats-light.svg" width="480" alt="GitHub stats: 101 contributions in the past year, 43 pull requests opened, 39 merged, 20 issues opened, 20 public repositories"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stats-dark.svg"><img src="assets/cards/stats-light.svg" width="480" alt="GitHub stats: 103 contributions in the past year, 43 pull requests opened, 39 merged, 20 issues opened, 20 public repositories"></picture>
 <!-- stats ends -->
 
 <sub>Languages are counted by how many of my public repos use them. They don't measure skill level.</sub>
@@ -83,12 +83,12 @@ Local Books is live at [steadylocalbooks.github.io](https://steadylocalbooks.git
 ## Latest updates
 
 <!-- updates starts -->
+- **site-guard:** [Restructure Nginx notes with incident process](https://github.com/byt3kn8/site-guard/commit/9685842455e9246f2ec06ec41859bfc16709507a) (23 Dec 2026)
+- **site-guard:** [Add Nginx troubleshooting notes](https://github.com/byt3kn8/site-guard/commit/eb343cf4265cd793a49fa8c536bbc5c8151130ec) (23 Dec 2026)
 - **soc-detection-lab:** [Add SOC lab README](https://github.com/byt3kn8/soc-detection-lab/commit/d84d35efa810365cac880e5cda184343e2645984) (22 Dec 2026)
 - **site-guard:** [Add Site Guard README](https://github.com/byt3kn8/site-guard/commit/2c1851fcf3763de0b6bde699bcb2f6b03ad9337d) (22 Dec 2026)
 - **Twoinone:** [feat(app): add Home batch card and My Flock screen (#43)](https://github.com/byt3kn8/twoinone/commit/946827020d564425fb1d5d32e1e357c0291b2d16) (21 Dec 2026)
 - **Twoinone:** [feat(app): add evening round screen (#42)](https://github.com/byt3kn8/twoinone/commit/094b7e1b9642c5afc43b6b699eed18b243934d57) (21 Dec 2026)
-- **Twoinone:** [feat(app): add the morning round, steps 1 to 5 (#44)](https://github.com/byt3kn8/twoinone/commit/ee8dc2658a24292ff3d114f03a58dea3f999747e) (20 Dec 2026)
-- **Local Books:** [Make the site mobile responsive; update site address](https://github.com/steadylocalbooks/steadylocalbooks.github.io/commit/9173867c2d6be4ae9f852d86ac55d9773d179ebd) (19 Dec 2026)
 <!-- updates ends -->
 
 ## Certifications
