@@ -64,7 +64,7 @@ I build software and automate how it gets tested, scanned and deployed. I have a
 
 <!-- stats starts -->
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/languages-dark.svg"><img src="assets/cards/languages-light.svg" width="330" alt="Top languages by number of repos: JavaScript 11, Python 4, Shell 2, Docker 1, Terraform 1"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stats-dark.svg"><img src="assets/cards/stats-light.svg" width="480" alt="GitHub stats: 103 contributions in the past year, 43 pull requests opened, 39 merged, 20 issues opened, 20 public repositories"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stats-dark.svg"><img src="assets/cards/stats-light.svg" width="480" alt="GitHub stats: 106 contributions in the past year, 43 pull requests opened, 39 merged, 20 issues opened, 20 public repositories"></picture>
 <!-- stats ends -->
 
 <sub>Languages are counted by how many of my public repos use them. They don't measure skill level.</sub>
